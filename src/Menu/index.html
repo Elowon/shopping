@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     /*   class Car{
+            constructor(name){
+                this.brand = name;
+            }
+        }
+
+        const mycar = new Car("ford");
+        document.write(mycar.brand); 
+    </script> <br>
+
+    <script>
+      /*  class Car2{
+            constructor(name){
+                this.brand = name;
+            }
+            present(){
+            return "I have a " + this.brand;
+        }
+        }
+        const mycar2 = new Car2("Benz");
+        document.write(mycar2.present()); */
+    </script> <br>
+
+    <script>
+        class Car3{
+            constructor(name){
+                this.brand = name;
+            }
+            present(){
+                return "I have a " + this.brand;
+            }
+        }
+
+        class Model extends Car3{
+            constructor(name, mod){
+                super(name);
+                this.model = mod;    
+            }
+            Show(){
+                return present() + " , it is a " + this.model;
+            }
+        }
+        const mycar3 = new Model("Ford", "Mustang");
+        document.write(mycar3.show()); 
+    </script>
+
+</body>
+</html>

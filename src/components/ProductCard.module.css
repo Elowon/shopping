@@ -1,0 +1,34 @@
+.Container {
+    width: 100%;
+    border: 1px solid white;
+    padding: 16px;
+    border-radius: 18px ;
+    text-align: center;
+}
+.Specifications {
+    list-style: none;
+    padding: 0;
+}
+
+.NotAvailable{
+    font-size: 14px; 
+    color: lightsalmon;
+}
+
+.Available{
+    font-size: 14px; 
+    color: lightgreen;
+}
+
+button {
+    background-color: hsla(125, 34%, 34%, 0.479);
+    padding: 5px 8px;
+    border-radius: 5px;
+    border: none;
+    color: wheat;
+    margin: 5px;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+}
+button:hover {
+    background-color: hsla(125, 34%, 34%, 0.979); ;
+}
